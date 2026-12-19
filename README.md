@@ -4,90 +4,129 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/rohit-gupta-84301339a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Rohit%20Gupta-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Rohit%20Gupta-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn Profile" />
   </a>
   <a href="https://leetcode.com/u/Z4zP0oqGtO/">
-    <img src="https://img.shields.io/badge/LeetCode-Z4zP0oqGtO-0f172a?style=flat-square&logo=leetcode&logoColor=f59e0b" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-Z4zP0oqGtO-0f172a?style=flat-square&logo=leetcode&logoColor=06b6d4" alt="LeetCode Profile" />
   </a>
   <a href="https://github.com/rohitgupta1234-gif">
-    <img src="https://img.shields.io/badge/GitHub-rohitgupta1234--gif-0f172a?style=flat-square&logo=github&logoColor=06b6d4" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-rohitgupta1234--gif-0f172a?style=flat-square&logo=github&logoColor=2dd4bf" alt="GitHub Profile" />
   </a>
+</div>
+
+<br />
+
+<div align="center">
+  <h2>🌐 Explore My Portfolio</h2>
+  <a href="https://rohit-gupta-portfolio-deploy.vercel.app">
+    <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO%20%E2%80%94%20Live%20Website-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8&labelColor=06b6d4" alt="Visit My Portfolio — Live Website" />
+  </a>
+  <p>
+    Explore my skills, projects, certifications, and Cloud &amp; DevOps learning journey on my live portfolio website.
+  </p>
 </div>
 
 ---
 
-### About Me
+### 👨‍💻 About Me
 
-I am a **B.Tech Computer Science and Engineering** student focused on strengthening my core software engineering fundamentals while building a path toward **AWS Cloud and DevOps Engineering**.
+I am a **B.Tech Computer Science and Engineering** student focused on strengthening my software engineering fundamentals while building a practical foundation in **AWS Cloud** and **DevOps Engineering**.
 
-- **Problem Solving:** Practicing Data Structures and Algorithms consistently in **C++** (sliding window, stacks, queues, hashing, and backtracking).
-- **Project Building:** Developing practical applications across **Python (AI/ML & Streamlit)**, **TypeScript/JavaScript**, **React**, **Node.js**, and **SQLite**.
-- **Cloud & DevOps Journey:** Actively learning **AWS Cloud** services, **Linux**, **Docker**, **CI/CD**, and **Infrastructure as Code** through hands-on labs and exercises.
-- **Goal:** Seeking software engineering, cloud, or DevOps internships where I can contribute, learn production workflows, and grow through real-world engineering.
+- **Problem Solving:** Practicing Data Structures and Algorithms consistently using **C++**.
+- **Project Building:** Building practical applications with **Python**, **TypeScript**, **JavaScript**, **React**, **Node.js**, and **SQLite**.
+- **Cloud & DevOps Journey:** Learning **AWS Cloud**, **Linux**, **Docker**, **CI/CD**, and **Infrastructure as Code** through hands-on labs.
+- **Career Goal:** Interested in **software engineering**, **cloud computing**, and **DevOps internships** where I can contribute, learn production workflows, and grow.
 
 ---
 
-### Technical Stack
+### 🛠️ Technical Stack *(Used in Projects & Practice)*
 
-#### Used in Projects & Practice
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,python,ts,js,html,css,react,nodejs,express,sqlite,git,github,vscode&perline=7" alt="Technologies used in projects" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,ts,js,html,css,react,nodejs,express,sqlite,git,github,vscode&perline=7" alt="Languages, frameworks, database, and tools used in projects" />
 </p>
 
 | Category | Technologies |
 | :--- | :--- |
-| **Programming** | C++ (DSA & OOP), Python, TypeScript, JavaScript, HTML5, CSS3 |
+| **Languages** | C++, Python, TypeScript, JavaScript, HTML5, CSS3 |
 | **Frameworks & Libraries** | React, Node.js, Express, Streamlit, TensorFlow |
-| **Databases & Tools** | SQLite, Git, GitHub, VS Code |
-
-#### Currently Learning (Cloud & DevOps Focus)
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,linux,docker,githubactions,terraform&perline=7" alt="Cloud and DevOps technologies currently learning" />
-</p>
-
-> **Learning Focus:** AWS Cloud Fundamentals & Hands-on Labs, Linux CLI, Containerization (Docker), CI/CD Pipelines (GitHub Actions), and Infrastructure as Code (Terraform).
+| **Database** | SQLite |
+| **Tools** | Git, GitHub, VS Code |
 
 ---
 
-### Featured Projects
+### ☁️ Currently Learning — Cloud & DevOps
+
+> These are technologies I am actively learning and practicing through labs and starter exercises, distinct from the stack already demonstrated in my completed projects.
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,linux,docker,githubactions,terraform&perline=5" alt="AWS, Linux, Docker, GitHub Actions, and Terraform" />
+</p>
+
+- **AWS Fundamentals:** IAM least-privilege concepts, EC2, S3, VPC networking, and cost-control checklists.
+- **Linux:** Command-line navigation, permissions, processes, and server administration basics.
+- **Docker Containerization:** Writing Dockerfiles, building images, port mapping, and local container testing.
+- **CI/CD:** Automated validation and Docker build checks using GitHub Actions.
+- **Infrastructure as Code:** Exploring declarative infrastructure concepts and starter Terraform configurations.
+
+---
+
+### 🚀 Featured Projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[ALWAYS_PRACTICE_DSA_QUESTION](https://github.com/rohitgupta1234-gif/ALWAYS_PRACTICE_DSA_QUESTION)** | Structured collection of C++ LeetCode solutions covering Sliding Window, Monotonic Stack, Queue, Hash Table, and Backtracking. | `C++` `DSA` `LeetCode` |
-| **[aws-cloud-devops-labs](https://github.com/rohitgupta1234-gif/aws-cloud-devops-labs)** | Hands-on AWS Cloud, Docker, GitHub Actions CI, and Terraform learning labs with architecture diagrams and cost-control docs. | `AWS` `Docker` `Terraform` `CI/CD` |
-| **[CropCare-AI](https://github.com/rohitgupta1234-gif/CropCare-AI)** | AI-powered crop disease detection and prevention app with Grad-CAM explainability, bilingual (EN/HI) disease guide, and prediction history. | `Python` `TensorFlow` `Streamlit` `SQLite` |
-| **[Handwritten-Assignment-Generator](https://github.com/rohitgupta1234-gif/Handwritten-Assignment-Generator)** | Full-stack application that analyzes handwriting samples and renders LLM-generated answers onto notebook pages with PDF/DOCX export. | `TypeScript` `Node.js` `Full-Stack` |
-| **[swasthyamitra-ai](https://github.com/rohitgupta1234-gif/swasthyamitra-ai)** | Multilingual (EN/HI) smart healthcare assistant prototype built for Decode SIH 2026 with symptom triage, hospital finder, and medical records. | `JavaScript` `Express` `SQLite` |
+| **[ALWAYS_PRACTICE_DSA_QUESTION](https://github.com/rohitgupta1234-gif/ALWAYS_PRACTICE_DSA_QUESTION)** | Structured collection of C++ LeetCode solutions (20 problems tracked in `stats.json`) covering Sliding Window, Monotonic Stack, Queue, Hash Table, and Backtracking. | `C++` `DSA` `LeetCode` |
+| **[aws-cloud-devops-labs](https://github.com/rohitgupta1234-gif/aws-cloud-devops-labs)** | Learning repository with VPC/EC2 architecture diagrams, IAM & cost-control notes, a containerized Python health-check demo (`Dockerfile`), a GitHub Actions CI workflow, and starter Terraform VPC templates. | `AWS` `Docker` `Terraform` `GitHub Actions` |
+| **[CropCare-AI](https://github.com/rohitgupta1234-gif/CropCare-AI)** | AI-powered crop disease detection and prevention system built with TensorFlow (MobileNetV2) and Streamlit. | `Python` `TensorFlow` `Streamlit` |
+| **[Handwritten-Assignment-Generator](https://github.com/rohitgupta1234-gif/Handwritten-Assignment-Generator)** | Full-stack AI handwritten assignment generator with notebook rendering and PDF/DOCX export. | `TypeScript` `Full-Stack` |
+| **[swasthyamitra-ai](https://github.com/rohitgupta1234-gif/swasthyamitra-ai)** | Multilingual (EN/HI) healthcare assistant prototype (Decode SIH 2026) implementing rule-based symptom triage, sample hospital finder, appointment booking, SQLite records, and scheme guidance. | `JavaScript` `Node.js` `Express` `SQLite` `Docker` |
 
 ---
 
-### Current Focus & Next Milestones
+### 🎯 Current Focus & Milestones
 
 - [x] Build core problem-solving fluency in C++ and STL (`ALWAYS_PRACTICE_DSA_QUESTION`)
-- [x] Ship full-stack and ML-backed applications (`CropCare-AI`, `Handwritten-Assignment-Generator`)
-- [ ] Complete hands-on **AWS** labs (IAM, EC2, S3, VPC, RDS) and document architecture notes on GitHub
-- [ ] Containerize existing projects with **Docker** and add **GitHub Actions** CI workflows
-- [ ] Build and deploy a cloud-native DevOps project using **Terraform** and **AWS**
+- [x] Build full-stack and machine-learning projects (`CropCare-AI`, `Handwritten-Assignment-Generator`, `swasthyamitra-ai`)
+- [ ] Complete hands-on AWS IAM, EC2, S3, VPC, and RDS labs
+- [ ] Practice Docker containerization across projects
+- [ ] Implement GitHub Actions CI/CD workflows
+- [ ] Deploy an AWS project with Terraform
+- [ ] Expand cloud architecture documentation and diagrams
 
 ---
 
-### GitHub Activity & Stats
+### 📊 GitHub Statistics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=rohitgupta1234-gif&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=06b6d4&text_color=cbd5e1" alt="Rohit Gupta GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitgupta1234-gif&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=rohitgupta1234-gif&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=06b6d4&text_color=cbd5e1" alt="Rohit Gupta GitHub Statistics" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitgupta1234-gif&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1" alt="Rohit Gupta Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=rohitgupta1234-gif&theme=tokyonight&hide_border=true&background=0f172a&stroke=1e3a8a&ring=06b6d4&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=rohitgupta1234-gif&theme=tokyonight&hide_border=true&background=0f172a&stroke=1e3a8a&ring=06b6d4&fire=38bdf8&currStreakLabel=38bdf8" alt="Rohit Gupta GitHub Contribution Streak" />
 </div>
-
-> *Note: If stats cards are temporarily unavailable due to external service limits, view live activity directly on my [GitHub Profile](https://github.com/rohitgupta1234-gif?tab=overview).*
 
 ---
 
-### Connect With Me
+### 🔗 Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/rohit-gupta-84301339a](https://www.linkedin.com/in/rohit-gupta-84301339a/)
-- **LeetCode:** [leetcode.com/u/Z4zP0oqGtO](https://leetcode.com/u/Z4zP0oqGtO/)
-- **GitHub:** [github.com/rohitgupta1234-gif](https://github.com/rohitgupta1234-gif)
+<div align="center">
+  <a href="https://rohit-gupta-portfolio-deploy.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Live%20Website-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8&labelColor=06b6d4" alt="Visit Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/rohit-gupta-84301339a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="Connect on LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/Z4zP0oqGtO/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-0f172a?style=for-the-badge&logo=leetcode&logoColor=06b6d4" alt="View LeetCode Profile" />
+  </a>
+  <a href="https://github.com/rohitgupta1234-gif">
+    <img src="https://img.shields.io/badge/GitHub-rohitgupta1234--gif-0f172a?style=for-the-badge&logo=github&logoColor=2dd4bf" alt="Follow on GitHub" />
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <p><strong>⭐ Thanks for visiting my profile!</strong></p>
+  <p><strong>Learning, building, and growing in Cloud &amp; DevOps. 🚀</strong></p>
+</div>
