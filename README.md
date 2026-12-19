@@ -1,8 +1,14 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=180&section=header&text=Rohit%20Gupta&fontSize=44&fontColor=ffffff&desc=B.Tech%20CSE%20Student%20%7C%20C%2B%2B%20%26%20DSA%20%7C%20Aspiring%20AWS%20Cloud%20%26%20DevOps%20Engineer&descSize=16&descAlignY=68" width="100%" alt="Rohit Gupta Header Banner" />
+  <img src="./assets/banner.svg" width="100%" alt="Rohit Gupta — B.Tech CSE Student | C++ & DSA | Aspiring AWS Cloud & DevOps Engineer" />
 </div>
 
 <div align="center">
+  <a href="https://www.linkedin.com/in/rohit-gupta-84301339a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Rohit%20Gupta-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/Z4zP0oqGtO/">
+    <img src="https://img.shields.io/badge/LeetCode-Z4zP0oqGtO-0f172a?style=flat-square&logo=leetcode&logoColor=f59e0b" alt="LeetCode" />
+  </a>
   <a href="https://github.com/rohitgupta1234-gif">
     <img src="https://img.shields.io/badge/GitHub-rohitgupta1234--gif-0f172a?style=flat-square&logo=github&logoColor=06b6d4" alt="GitHub" />
   </a>
@@ -82,4 +88,6 @@ I am a **B.Tech Computer Science and Engineering** student focused on strengthen
 
 ### Connect With Me
 
+- **LinkedIn:** [linkedin.com/in/rohit-gupta-84301339a](https://www.linkedin.com/in/rohit-gupta-84301339a/)
+- **LeetCode:** [leetcode.com/u/Z4zP0oqGtO](https://leetcode.com/u/Z4zP0oqGtO/)
 - **GitHub:** [github.com/rohitgupta1234-gif](https://github.com/rohitgupta1234-gif)
