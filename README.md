@@ -6,13 +6,6 @@
   <a href="https://github.com/rohitgupta1234-gif">
     <img src="https://img.shields.io/badge/GitHub-rohitgupta1234--gif-0f172a?style=flat-square&logo=github&logoColor=06b6d4" alt="GitHub" />
   </a>
-  <!-- Replace the placeholder URLs below with your actual profile links -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/u/YOUR-LEETCODE-USERNAME">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-0f172a?style=flat-square&logo=leetcode&logoColor=f59e0b" alt="LeetCode" />
-  </a>
 </div>
 
 ---
@@ -55,6 +48,7 @@ I am a **B.Tech Computer Science and Engineering** student focused on strengthen
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[ALWAYS_PRACTICE_DSA_QUESTION](https://github.com/rohitgupta1234-gif/ALWAYS_PRACTICE_DSA_QUESTION)** | Structured collection of C++ LeetCode solutions covering Sliding Window, Monotonic Stack, Queue, Hash Table, and Backtracking. | `C++` `DSA` `LeetCode` |
+| **[aws-cloud-devops-labs](https://github.com/rohitgupta1234-gif/aws-cloud-devops-labs)** | Hands-on AWS Cloud, Docker, GitHub Actions CI, and Terraform learning labs with architecture diagrams and cost-control docs. | `AWS` `Docker` `Terraform` `CI/CD` |
 | **[CropCare-AI](https://github.com/rohitgupta1234-gif/CropCare-AI)** | AI-powered crop disease detection and prevention app with Grad-CAM explainability, bilingual (EN/HI) disease guide, and prediction history. | `Python` `TensorFlow` `Streamlit` `SQLite` |
 | **[Handwritten-Assignment-Generator](https://github.com/rohitgupta1234-gif/Handwritten-Assignment-Generator)** | Full-stack application that analyzes handwriting samples and renders LLM-generated answers onto notebook pages with PDF/DOCX export. | `TypeScript` `Node.js` `Full-Stack` |
 | **[swasthyamitra-ai](https://github.com/rohitgupta1234-gif/swasthyamitra-ai)** | Multilingual (EN/HI) smart healthcare assistant prototype built for Decode SIH 2026 with symptom triage, hospital finder, and medical records. | `JavaScript` `Express` `SQLite` |
@@ -89,6 +83,3 @@ I am a **B.Tech Computer Science and Engineering** student focused on strengthen
 ### Connect With Me
 
 - **GitHub:** [github.com/rohitgupta1234-gif](https://github.com/rohitgupta1234-gif)
-- **LinkedIn:** `https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME` *(update with your profile URL)*
-- **LeetCode:** `https://leetcode.com/u/YOUR-LEETCODE-USERNAME` *(update with your profile URL)*
-- **Email:** `YOUR-EMAIL@example.com` *(optional — add a public contact email if desired)*
