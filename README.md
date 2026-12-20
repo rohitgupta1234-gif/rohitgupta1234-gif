@@ -62,9 +62,9 @@ I am a **B.Tech Computer Science and Engineering** student focused on strengthen
   <img src="https://skillicons.dev/icons?i=aws,linux,docker,githubactions,terraform&perline=5" alt="AWS, Linux, Docker, GitHub Actions, and Terraform" />
 </p>
 
-- **AWS Fundamentals:** IAM least-privilege concepts, EC2, S3, VPC networking, and cost-control checklists.
-- **Linux:** Command-line navigation, permissions, processes, and server administration basics.
-- **Docker Containerization:** Writing Dockerfiles, building images, port mapping, and local container testing.
+- **AWS Fundamentals:** IAM least-privilege concepts, EC2 (Amazon Linux 2023), S3, VPC networking, Security Groups, and cost-control checklists.
+- **Linux:** Command-line navigation, permissions, systemd services, and server administration basics.
+- **Docker Containerization:** Writing Dockerfiles (`nginx:latest`, `node:20-slim`, `python:3.12-slim`), publishing versioned images to Docker Hub (`rohitgupta2608/my-first-website:v2`), port mapping, and container testing.
 - **CI/CD:** Automated validation and Docker build checks using GitHub Actions.
 - **Infrastructure as Code:** Exploring declarative infrastructure concepts and starter Terraform configurations.
 
@@ -74,6 +74,7 @@ I am a **B.Tech Computer Science and Engineering** student focused on strengthen
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| **[dockerized-website-aws-ec2](https://github.com/rohitgupta1234-gif/dockerized-website-aws-ec2)** | Containerized a static HTML website using Docker and Nginx, published versioned image [`rohitgupta2608/my-first-website:v2`](https://hub.docker.com/r/rohitgupta2608/my-first-website) to Docker Hub, and deployed it on AWS EC2 (Amazon Linux 2023). | `Docker` `AWS EC2` `Nginx` `Linux` |
 | **[ALWAYS_PRACTICE_DSA_QUESTION](https://github.com/rohitgupta1234-gif/ALWAYS_PRACTICE_DSA_QUESTION)** | Structured collection of C++ LeetCode solutions (20 problems tracked in `stats.json`) covering Sliding Window, Monotonic Stack, Queue, Hash Table, and Backtracking. | `C++` `DSA` `LeetCode` |
 | **[aws-cloud-devops-labs](https://github.com/rohitgupta1234-gif/aws-cloud-devops-labs)** | Learning repository with VPC/EC2 architecture diagrams, IAM & cost-control notes, a containerized Python health-check demo (`Dockerfile`), a GitHub Actions CI workflow, and starter Terraform VPC templates. | `AWS` `Docker` `Terraform` `GitHub Actions` |
 | **[CropCare-AI](https://github.com/rohitgupta1234-gif/CropCare-AI)** | AI-powered crop disease detection and prevention system built with TensorFlow (MobileNetV2) and Streamlit. | `Python` `TensorFlow` `Streamlit` |
@@ -86,9 +87,9 @@ I am a **B.Tech Computer Science and Engineering** student focused on strengthen
 
 - [x] Build core problem-solving fluency in C++ and STL (`ALWAYS_PRACTICE_DSA_QUESTION`)
 - [x] Build full-stack and machine-learning projects (`CropCare-AI`, `Handwritten-Assignment-Generator`, `swasthyamitra-ai`)
-- [ ] Complete hands-on AWS IAM, EC2, S3, VPC, and RDS labs
-- [ ] Practice Docker containerization across projects
-- [ ] Implement GitHub Actions CI/CD workflows
+- [x] Containerize and deploy a static website on AWS EC2 using Docker, Nginx, and Docker Hub (`dockerized-website-aws-ec2`)
+- [ ] Complete hands-on AWS IAM, S3, VPC, and RDS labs
+- [ ] Automate Docker builds and EC2 deployments with GitHub Actions CI/CD
 - [ ] Deploy an AWS project with Terraform
 - [ ] Expand cloud architecture documentation and diagrams
 
